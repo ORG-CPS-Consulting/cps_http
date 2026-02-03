@@ -1,0 +1,43 @@
+/*
+This is an Elated Product - www.elated.com.
+Copyright (c) 1996-2008 Elated Communications Ltd.
+*/
+
+/* Sets up the menu */
+
+#top-menu
+{
+	padding: 0;
+	margin: 0 0 0 0;
+	list-style: none;
+	float: right;
+}
+
+#top-menu li 
+{
+	float: left;
+}
+
+
+/* Defines the appearance of the links */
+
+#top-menu a 
+{
+	font-size: 0.8em;
+	color: #000000;
+	text-decoration: none;
+	font-weight: bold;
+	letter-spacing: -0.05em;
+	padding: 0 0 0 10px;
+}
+
+#top-menu a:hover 
+{
+	color: #fff;
+}
+
+#top-menu a.visited 
+{
+	color: #666;
+}
+

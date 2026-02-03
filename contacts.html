@@ -1,0 +1,175 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+
+<!-- 
+This is an Elated PageKit - www.elated.com. 
+All artwork copyright (c) 1996-2008 Elated Communications Ltd.
+By using this PageKit, you are agreeing to the Terms of Use available online at www.elated.com/usage/ 
+-->
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<title>CPS Consulting</title>
+
+<link rel="stylesheet" type="text/css" href="css/style.css"/>
+<link rel="stylesheet" type="text/css" href="css/style_top_menu.css"/>
+
+<style type="text/css">
+<!--
+body {
+	background-image: url(images/bg_grad.gif);
+}
+.style9 {
+	color: #000066;
+	font-size: 16px;
+}
+-->
+</style>
+
+<script src="https://smtpjs.com/v3/smtp.js"></script>
+<script type="text/javascript">
+
+  function sendMail() {
+//   alert(document.getElementById("tname").value); 
+   var vname = document.getElementById("tname").value;
+   var vemail = document.getElementById("temail").value;
+   var vphone = document.getElementById("tphone").value;
+   var vsubject = document.getElementById("tsubject").value;
+   var vmessage ;
+   
+Email.send({
+    Host :  "mail.cpsthai.com",
+    Username : "phailin@cpsthai.com",
+    Password : "*phailin",
+    To : 'chuyot@cpsthai.com', 
+    From : vemail,
+    Subject : "Website " + vsubject, 
+    Body : " My name is " +  vname + "<br> My phone number is " + vphone + " <br> My email is " + vemail 
+    }).then(function(message){
+	if(message="OK"){
+    	alert("Complete. Thank you for contacting us." )
+		} else {
+		alert("error" + message)
+		}
+   });
+  }
+</script>
+</head>
+<body class="dining-furniture">
+
+<!-- Start outer-container">-->
+<div id="outer-container">
+
+    <!-- start header -->
+    <div id="header">
+    
+    	<!-- Logo and strapline -->
+    	<div id="logo">
+    		
+			<h1><a href="../index.html"><span class="highlight-colour"><img src="images/logo CPS.png" alt="" width="97" height="94" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; <img src="images/cps1.jpg" alt="" width="136" height="85" align="right" /></h1>
+    		<h2>CPS Consulting Co., Ltd.</h2>
+   	  </div>
+    	<!-- End logo and strapline -->
+            
+			<!-- Top navigation -->
+			<div id="navigation">
+				
+				<ul id="top-menu">
+					<li><a href="index">Home</a></li>
+					<li><a href="services">Services</a></li>
+					<li><a href="job">Job</a></li>
+					<li><a href="contacts">Contact Us</a></li>
+					<li><a href="https://www.itxserv.com/pages/UI.php" target="_blank">Customer Support</a></li>
+					<li><a href="references">Customer Ref.</a></li>
+					<li><a href="News">News</a></li>
+					<li><a href="privacypolicy">Privacy Policy</a></li>
+				</ul>
+				
+			</div>
+			<!-- End Top navigation -->
+      	
+      <div class="clear"></div>
+      
+    </div>
+    <!-- end header -->
+    
+    
+    <!-- Start Content areas -->
+  <div id="content-container">
+    	
+    	    		
+			<!-- Left Content -->
+    <div id="content-left">
+
+				
+				<h3>Contact Us</h3>
+				
+				<p class="big">CPS Consulting Co., Ltd.</p>
+				
+	    <p class="narrow">33rd floor Interchange21 Building, Office No.3317 399 Sukhumvit Road, Klongtoey-nua, Wattana, Bangkok 10110				
+<br>
+Tel/Fax: 0-2660 6208/0-2660 3881				
+<br />
+		  E-mail : <a href="mailto:sales@cpsthai.com" target="_blank">sales@cpsthai.com <br />
+		  </a>Mobile :
+	    081-493-9424 (Mr.Chuyot Chansongsakun)</p>
+              <img src="http://www.cpsthai.com/images/map.png" alt="Map to CPS Office"/> 
+				
+				
+	  </div>
+			
+		  <!-- Right content -->
+          <div class="clear">
+            <form id="form1" method="post" action="">
+              <p>&nbsp;</p>
+            </form>
+          </div>
+          <form id="form2" method="post" action="">
+            <p>&nbsp;</p>
+            <p align="left" class="style9">Let’s Connect </p>
+            <p align="left" class="style9"><br />
+            If you are interested in our services, please fill this  form.</p>
+            <p><br />
+              <label>Your Name (required)<br />
+              <input type="text" name="textfield" id="tname" "size="40" />
+              </label>
+            </p>
+            <p> 
+              <label>You Email (required) <br />
+              <input type="text" name="textfield2" id="temail" "size="40" />
+              </label>
+            </p>
+            <p>
+              <label>Your phone<br />
+              <input type="text" name="textfield3" id="tphone" "size="40"/>
+              </label>
+            </p>
+            <p>
+              <label>Subject<br />
+              <input type="text" name="textfield32" id="tsubject" "size="40" />
+              </label>
+</p>
+
+            <p><label>
+			<input type="button" onclick="sendMail()" value="send" />
+      
+            </label>
+            </p>
+          </form>
+  </div>
+    <!-- End Content areas -->
+    
+      
+    
+    <!-- Start footer -->
+    <div id="footer">
+    <p>CPS Consulting &copy; 2002-2010 <a href="http://www.cpsthai.com/">CPSTHAI.com</a> <a href="https://www.facebook.com/cpsthai.consulting/" target="_blank"></a> <a href="https://www.facebook.com/cpsthai.consulting/" target="_blank"><img src="images/icon-face2.jpg" alt="" width="20" height="20" /></a></p>   </a></p>        
+    </div>
+    <!-- End footer -->
+     
+</div>
+<!-- End outer container -->
+
+</body>
+</html>
